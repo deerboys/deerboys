@@ -1,4 +1,6 @@
 -------
 
 <img width="936" height="590" alt="1000002150" src="https://github.com/user-attachments/assets/2ab92324-5385-44eb-b83e-9cea89e38910" />
-when it rains remember his name. 
+
+ 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=16&pause=1000&color=B40202&center=true&width=435&lines=tired+already%3F+;the+party+hasn't+even+started!+)](https://git.io/typing-svg)
