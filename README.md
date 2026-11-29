@@ -8,5 +8,4 @@
 
 -------
 
-
-　　$\color{#E05D44}{\textsf{      ya sure yur not a sore loser? 　　ya race like one}}$
+$\color{#E05D44}{\textsf{      ya sure yur not a sore loser? 　　ya race like one}}$
