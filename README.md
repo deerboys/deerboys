@@ -5,3 +5,8 @@
 
  
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=16&pause=1000&color=B40202&center=true&width=435&lines=tired+already%3F+;the+party+hasn't+even+started!+)](https://git.io/typing-svg)
+
+-------
+
+
+　　hi motogp n nscar int or someone dies
