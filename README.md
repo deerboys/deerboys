@@ -10,4 +10,4 @@
 
 `mm93` : $\color{#8B0000}{\textsf{      ya sure yur not a sore loser? 　　ya race like one}}$
 
-<img width="498" height="385" alt="1000002166" src="https://github.com/user-attachments/assets/d3db39f6-ed74-44d1-92e4-92b1e35921fa" />
+<img width="936" height="590" alt="1000002166" src="https://github.com/user-attachments/assets/d3db39f6-ed74-44d1-92e4-92b1e35921fa" />
