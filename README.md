@@ -9,4 +9,4 @@
 -------
 
 
-　　hi motogp n nscar int or someone dies
+　　$\color{#E05D44}{\textsf{      ya sure yur not a sore loser? 　　ya race like one}}$
